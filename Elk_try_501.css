@@ -1,0 +1,239 @@
+/* Source Serif 4 */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4&display=swap');
+
+/* BODY BACKGROUND */
+body {
+	background: url('https://cdn.discordapp.com/attachments/1239555220027998209/1482712500595196004/download_69.jpg') center center fixed;
+	background-size: cover;
+	font-family: 'Source Serif 4', serif;
+	color: #533723;
+}
+
+/* MAIN PANEL */
+.container.main {
+	background: rgba(0,0,0,0.5);
+	border: none;
+	box-shadow: none;
+	border-radius: 0;
+}
+
+.col-md-9 {
+	background: none;
+	border-right: none;
+}
+
+/* TOPBAR */
+.topbar {
+	background: rgba(0,0,0,0.5);
+	border: none;
+	color: #734C30;
+	border-radius: 0;
+}
+
+/* NAVBAR */
+.navbar {
+	background: rgba(0,0,0,0.5);
+	border-bottom: none;
+	color: #734C30;
+	border-radius: 0;
+}
+
+.navbar li a {
+	color: #322115 !important;
+}
+
+.navbar li a:hover {
+	background: rgba(0,0,0,0.5) !important;
+	color: #322115 !important;
+	border-radius: 0;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+	background: rgba(0,0,0,0.5) !important;
+	border: none;
+	border-radius: 0;
+}
+
+.breadcrumb .active {
+	color: #734C30;
+}
+
+.breadcrumb::after {
+	content: "Template by Katie (#106445)";
+	color: #322115;
+	position: absolute;
+	right: 13%;
+	z-index: 100;
+}
+
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+	.breadcrumb::after { right: 20%; }
+}
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+	.breadcrumb::after { right: 20%; }
+}
+@media only screen and (max-width: 767px) {
+	.breadcrumb::after { right: 22%; }
+}
+
+/* BUTTONS */
+input.floatright, input.floatright:hover,
+button.button, button.button:hover {
+	background: rgba(0,0,0,0.5) !important;
+	border: none !important;
+	border-radius: 0 !important;
+	color: #734C30 !important;
+}
+
+/* ALERTS */
+.alert, .alert-warning, .alert-danger {
+	background: rgba(0,0,0,0.5) !important;
+	border: none;
+	color: #B4774B;
+	border-radius: 0 !important;
+}
+
+/* HEADERS */
+h1 { color: #533723; font-size: 90px; text-align: center; font-family: 'Source Serif 4', serif; }
+h2 { color: #734C30; font-size: 24px; text-align: center; }
+h3 { color: #734C30 !important; font-size: 14px !important; }
+.sidebar h3 { color: #322115 !important; font-size: 26px !important; font-family: 'Source Serif 4', serif; }
+
+/* PANELS */
+.panel {
+	background: rgba(0,0,0,0.5) !important;
+	box-shadow: none !important;
+	border: none !important;
+	color: #322115 !important;
+	border-radius: 0;
+}
+
+/* ENERGY BARS */
+.progress { background: rgba(0,0,0,0.5); color: #93613E !important; border-radius: 0 !important; }
+.progress-bar { background: rgba(0,0,0,0.5); color: #734C30 !important; border-radius: 0 !important; }
+.progress div { color: #734C30 !important; }
+
+/* CHAT */
+.s-chat-message:nth-child(even) { background: rgba(0,0,0,0.5) !important; color: #734C30 !important; border: none !important; }
+.s-chat-message:nth-child(odd) { background: rgba(0,0,0,0.5) !important; color: #533723 !important; border: none !important; }
+.s-chat-message__pinned { background: rgba(0,0,0,0.5) !important; color: #93613E !important; border: none !important; }
+.s-chat-message_timestamp { color: #533723 !important; }
+div#chatMessageContainer { border: none !important; }
+button#label_currentChannel { background: rgba(0,0,0,0.5) !important; color: #533723 !important; border: none !important; }
+
+/* LION INFO TABLE */
+.table { background: rgba(0,0,0,0.5); border: none !important; border-collapse: separate; border-radius: 0; }
+.top, .bottom, th { background: rgba(0,0,0,0.5) !important; color: #533723 !important; border-radius: 0; }
+td.bottom a { text-decoration: none !important; }
+.inner-table .left { background: rgba(155,226,242,0.6) !important; color: #734C30; border-radius: 0; }
+.inner-table .right { background: none; border-radius: 0 !important; }
+
+/* CAVE / MOUND / PRIDE OVERVIEW IMAGES */
+div.cave-grid > img,
+div.mound-grid > img {
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+	border-radius: 0;
+}
+
+/* Custom cave images */
+a[href$="CAVE ID"] > div.cave-grid > img {
+	background-image: url('https://media.discordapp.net/attachments/1239555220027998209/1483562735407988827/Just_beautiful____1.jpg');
+	background-size: cover;
+	background-position: center;
+	width: 100%;
+	height: 180px;
+	display: block;
+}
+
+a[href$="lionoverview.php?id=PLAYER ID"] > div.cave-grid > img {
+	background-image: url('https://media.discordapp.net/attachments/1239555220027998209/1483563083682021478/download_72_1.jpg');
+	background-size: cover;
+	background-position: center;
+	width: 100%;
+	height: 180px;
+	display: block;
+}
+
+a[href$="unsorted.php?id=PLAYER ID"] > div.cave-grid > img {
+	background-image: url('https://media.discordapp.net/attachments/1239555220027998209/1483563276322476174/Beautiful_Bull__Photo_courtesy_of_Rocky_Mountain_Elk_Foundation__1.jpg');
+	background-size: cover;
+	background-position: center;
+	width: 100%;
+	height: 180px;
+	display: block;
+}
+
+/* MOUND EXAMPLE */
+div.mound-grid > img {
+	background-image: url('https://media.discordapp.net/attachments/1239555220027998209/1483563603658412215/download_73_1.jpg');
+	background-size: cover;
+	background-position: center;
+	width: 100%;
+	height: 180px;
+	display: block;
+}
+
+/* BOXES */
+.boxcontainer { background: none; height: auto; padding: 0; justify-content: center; display: flex; }
+.smallbox, .mediumbox, .largebox, .smallhoverbox, .mediumhoverbox, .largehoverbox {
+	float: left;
+	background: rgba(0,0,0,0.5);
+	color: #734C30;
+	padding: 10px;
+	border: none;
+	border-radius: 0;
+	margin: 10px;
+	overflow: auto;
+	transition: 3s;
+}
+.smallbox { width: 28.4%; height: 150px; }
+.mediumbox { width: 43.8%; height: 150px; }
+.largebox { width: 90%; height: 150px; }
+.smallhoverbox { width: 28.4%; height: 50px; }
+.smallhoverbox:hover { height: 150px; }
+.mediumhoverbox { width: 43.8%; height: 50px; }
+.mediumhoverbox:hover { height: 150px; }
+.largehoverbox { width: 90%; height: 150px; }
+.largehoverbox:hover { height: 150px; }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #ffffff; }
+::-webkit-scrollbar-thumb { background: #000000; border-radius: 0; }
+
+/* AVATARS */
+div#lion_image, table#player img { opacity: 1; border-radius: 50% !important; overflow: hidden; }
+
+/* ACCOUNT OPTIONS */
+.item-header { background: rgba(0,0,0,0.5) !important; color: #93613E !important; border-radius: 0 !important; }
+.item { background: rgba(0,0,0,0.5) !important; border: none !important; border-radius: 0 !important; }
+div.slider.round { background: #533723 !important; }
+div.slider.round::before { background: #533723 !important; }
+
+/* LINKS */
+a:link, a:visited { color: #93613E !important; }
+a:hover { color: #93613E !important; }
+
+/* FOOTER */
+div.container.footer.center.white.visible-lg.visible-md.visible-sm,
+div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
+	color: #93613E !important;
+	text-shadow: none !important;
+}
+
+/* LOGO REPLACER */
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
+	content: url('https://media.discordapp.net/attachments/992508580597076061/1483561789642768506/dfn7n0y-3145c080-1399-4306-8361-29f172c9098d.png');
+}
+
+/* MEDIA QUERIES */
+@media only screen and (max-width: 767px) {
+	.container.main .hidden-xs { display: block !important; }
+}
+
+@media only screen and (min-width: 1200px) {
+	div.quote { width: 790px; }
+}
